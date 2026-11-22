@@ -2,14 +2,14 @@
 
 # About Peperehobbits01
 
-Hi, I am Peperehobbits01! A small developer that likes to learn more, and that take time to make stuff correctly. Mostly working on my own project for now. I might help open source project, others then my own soon! I like privacy and think that it should be a standard. I am using Linux (not arch by the way) and I am working on what you could say big projects, like my Minecraft Modpack, The CreateWay SMP! 
+Hi, I am Peperehobbits01! A small developer that likes to learn more, and that take time to make stuff correctly. Mostly working on my own projects right now, but I plan to help open source project other then my owns soon! I like privacy and think that it should be a standard. I am using Linux Mint has my daily driver and I am working on what you could call big projects, like my Minecraft Modpack, The CreateWay modpack ! 
 
-# My skills right now and the ones I am learning
+# My skills :
 
 ## The ones I have :
 <p align="left"><a target="_blank" href=""><img height="30" src="./Assets/javascript-logo.png" alt=""></a><img height="30" src="./Assets/Node.js-Logo.png" alt=""></a><img height="30" src="./Assets/visual-studio-code-logo.png" alt=""><img height="30" src="./Assets/mysql-logo.png" alt=""><img height="30" src="./Assets/debian-logo.png" alt=""></p>
 
-## The ones I am learning :
+## The ones I am currently learning :
 
 <p align="left"><a target="_blank" href=""><img height="30" src="./Assets/typescript-logo.png" alt=""></a><img height="30" src="./Assets/intellij-idea-logo.png" alt=""></a><img height="30" src="./Assets/java-logo.png" alt=""><img height="30" src="./Assets/webstorm-svgrepo-com.svg" alt=""><img height="30" src="./Assets/python-svgrepo-com.svg" alt=""><img height="30" src="./Assets/Unity-logo.png" alt=""><img height="30" src="./Assets/Unreal_Engine-logo.png" alt=""></p>
 
