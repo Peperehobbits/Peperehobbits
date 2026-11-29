@@ -1,8 +1,8 @@
 <p align="center"><a target="_blank" href=""><img height="180" src="./Assets/Logo Pepere.png" alt=""></a></p>
 
-# About Peperehobbits01
+# About Peperehobbits
 
-Hi, I am Peperehobbits01! A small developer that likes to learn more, and that take time to make stuff correctly. Mostly working on my own projects right now, but I plan to help open source project other then my owns soon! I like privacy and think that it should be a standard. I am using Linux Mint has my daily driver and I am working on what you could call big projects, like my Minecraft Modpack, The CreateWay modpack ! 
+Hi, I am Peperehobbits! A small developer that likes to learn more, and that take time to make stuff correctly. Mostly working on my own projects right now, but I plan to help open source project other then my owns soon! I like privacy and think that it should be a standard. I am using Linux Mint has my daily driver and I am working on what you could call big projects, like my Minecraft Modpack, The CreateWay modpack ! 
 
 # My skills :
 
